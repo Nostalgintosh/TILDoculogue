@@ -1,4 +1,7 @@
 # TODAY I LEARN!
+
+[![BRIEF: Multi-Licensed](https://img.shields.io/badge/BRIEF-Multi--Licensed%20%7C%20Choose%20Track-007EC6?style=flat-square)](./BRIEF.md)
+
 ## Today I Learn something new every day! To networking through simple coding tricks in Linux and VS Code
 
 I'm using My Nostalgintosh Classic Computer as my Fedora Kinoit as by my coding and AI computer.
@@ -6,6 +9,10 @@ I'm using My Nostalgintosh Classic Computer as my Fedora Kinoit as by my coding 
 I am organizing by Operating System, Software, Hardware, Programming and Network.
 
 ## License
+
+> **SOURCE CODE DISCLOSURE NOTICE:**
+> - **Choose `MIT` or `Apache-2.0`:** You **CAN** use and modify this code **without showing your source code**.
+> - **Choose `GPL-3.0`:** You **MUST show your source code** if you modify, change, and distribute this software.
 
 This project is multi-licensed under **[MIT / Apache-2.0 / GPL-3.0]** (choose the track that fits your use case).
 
