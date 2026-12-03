@@ -11,12 +11,12 @@
 > - **Choose `GPL-3.0`:** You **MUST show your source code** if you modify, change, and distribute this software.
 
 # BRIEF — Baseline Rights, Intent, & Explanation File
-**Spec Version:** BRIEF-1.0  
 **Project:** TILDoculogue  
+**Document Revision:** [`7caf0abf3ddd`](https://github.com/Nostalgintosh/TILDoculogue/tree/7caf0abf3ddd51585f41fbfe630f386f1871a472)  
 **Copyright:** Copyright (c) 2026 Nostalgintosh  
 **Available License Tracks:** `MIT` | `Apache-2.0` | `GPL-3.0-only`  
 **SPDX Expression:** `MIT OR Apache-2.0 OR GPL-3.0-only`  
-**Governing Legal Text:** See `/licenses/` directory
+**Governing Legal Text:** [Repository notice](https://github.com/Nostalgintosh/TILDoculogue/blob/7caf0abf3ddd51585f41fbfe630f386f1871a472/LICENSE) | [MIT](https://github.com/Nostalgintosh/TILDoculogue/blob/7caf0abf3ddd51585f41fbfe630f386f1871a472/licenses/MIT.txt) | [Apache-2.0](https://github.com/Nostalgintosh/TILDoculogue/blob/7caf0abf3ddd51585f41fbfe630f386f1871a472/licenses/APACHE-2.0.txt) | [GPL-3.0-only](https://github.com/Nostalgintosh/TILDoculogue/blob/7caf0abf3ddd51585f41fbfe630f386f1871a472/licenses/GPL-3.0.txt)
 
 ---
 
